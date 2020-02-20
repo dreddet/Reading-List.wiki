@@ -11,6 +11,7 @@ This is my running reading list for product, management, and personal growth. Ha
 7. [Robinhood Snacks](https://snacks.robinhood.com/) 
 8. [SVPG](https://svpg.com/articles/) 
 9. [The Product Person](https://theproductperson.substack.com/) 
+10. [Farnham Street Newsletter](https://fs.blog/newsletter/) 
 
 # Blogs
 ## On Product
@@ -54,6 +55,17 @@ This is my running reading list for product, management, and personal growth. Ha
 # Books
 ## On Marketing
 1. [Obviously Awesome by April Dunford](https://aprildunford.com/obviously-awesome/) 
+
+## On Management
+1. [High Output Management by Andy Grove](https://smile.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884?pldnSite=1) 
+2. [Phoenix Project by Gene Kim](https://smile.amazon.com/Phoenix-Project-Helping-Business-Anniversary/dp/B00VATFAMI?pldnSite=1) 
+
+## On Product
+1. [Inspired by Marty Cagan](https://smile.amazon.com/INSPIRED-Create-Tech-Products-Customers-ebook/dp/B077NRB36N)
+
+## On Starting/Finding a Job
+1. 
+
 
 
 # Random Quotes 
