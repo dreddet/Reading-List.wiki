@@ -52,6 +52,7 @@ This is my running reading list for product, management, and personal growth. Ha
 
 ## On Product
 1. [Establishing Product Principles](https://www.intercom.com/blog/podcasts/intercom-on-product-ep04/) 
+1. [Product as a Founder](https://firstround.com/review/after-15-years-as-a-product-leader-ceo-and-now-vc-heres-the-advice-i-always-share-with-future-founders/) 
 
 # Books
 ## On Management
