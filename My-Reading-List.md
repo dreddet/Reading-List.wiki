@@ -17,6 +17,7 @@ This is my running reading list for product, management, and personal growth. Ha
 ## On Product
 1. https://svpg.com/articles/
 1. https://www.intercom.com/blog/product-and-design/
+1. https://firstround.com/review/
 ## On Marketing
 ## On UI/UX
 1. https://www.nngroup.com/
