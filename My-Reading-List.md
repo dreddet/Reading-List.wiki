@@ -46,7 +46,8 @@ This is my running reading list for product, management, and personal growth. Ha
 1. [UI/UX Research Methodologies](https://www.nngroup.com/articles/which-ux-research-methods/) 
 
 ## On Strategy
-1. [Elements of Value Framework](https://media.bain.com/elements-of-value/#) 
+1. [Elements of Value Framework](https://media.bain.com/elements-of-value/#)
+1. [Marty on Product Strategy](https://svpg.com/insights/product/strategy/) 
 
 ## On Product
 1. [Establishing Product Principles](https://www.intercom.com/blog/podcasts/intercom-on-product-ep04/) 
