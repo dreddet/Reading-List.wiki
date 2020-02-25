@@ -58,17 +58,32 @@ This is my running reading list for product, management, and personal growth. Ha
 ## On Management
 1. [High Output Management](https://smile.amazon.com/High-Output-Management-Andrew-Grove/dp/0679762884?pldnSite=1) 
 1. [Phoenix Project](https://smile.amazon.com/Phoenix-Project-Helping-Business-Anniversary/dp/B00VATFAMI?pldnSite=1) 
-1. [Crucial Conversations](https://www.amazon.com/Crucial-Conversations-Talking-Stakes-Edition/dp/0071771328) 
+1. [Crucial Conversations](https://smile.amazon.com/Crucial-Conversations-Talking-Stakes-Edition/dp/0071771328)
+1. [Getting to Yes](https://www.amazon.com/gp/product/B0051SDM5Q) 
+
+## On Strategy & Planning
+1. [Crossing the Chasm](https://smile.amazon.com/Crossing-Chasm-3rd-Disruptive-Mainstream/dp/0062292986/)
+1. [Innovator's Dilemma](https://smile.amazon.com/Innovators-Dilemma-Technologies-Management-Innovation/dp/1633691780)
+1. [The Four Steps to the Epiphany](https:/smile.amazon.com/gp/product/B00FLZKNUQ/)
+1. [The Mythical Man-Month](https://smile.amazon.com/gp/product/B00B8USS14/)
+1. [The Lean Startup](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/B005MM7HY8)
 
 ## On Product
 1. [Inspired](https://smile.amazon.com/INSPIRED-Create-Tech-Products-Customers-ebook/dp/B077NRB36N)
-1. [Cracking the PM Interview](https://www.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818/ref=sr_1_4?keywords=product+interview&qid=1582574795&s=books&sr=1-4) 
+1. [Cracking the PM Interview](https://smile.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818/) 
+
+## On Marketing
 1. [Obviously Awesome](https://aprildunford.com/obviously-awesome/) 
+1. [Purple Cow](https://www.amazon.com/gp/product/B00316UMS0/)
 
 ## On Starting/Finding a Job
-1. [The First 90 Days](https://www.amazon.com/First-90-Days-Strategies-Expanded/dp/1422188612/)
+1. [The First 90 Days](https://smile.amazon.com/First-90-Days-Strategies-Expanded/dp/1422188612/)
 
-
+## On Design
+1. [The Design of Everyday Things](https://www.amazon.com/gp/product/B00E257T6C/)
+1. [Hooked](https://www.amazon.com/gp/product/B00LMGLXTS/)
+1. [Sprint](https://www.amazon.com/gp/product/B010MH1DAQ/)
+1. 
 
 # Random Quotes 
 1. Always use an ordered list-- that way, you have something to argue about. 
