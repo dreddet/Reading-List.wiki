@@ -87,4 +87,4 @@ This is my running reading list for product, management, and personal growth. Ha
 
 # Random Quotes 
 1. Always use an ordered list-- that way, you have something to argue about. 
-
+1. First person to write it down-- wins.
