@@ -60,7 +60,6 @@ The Goal here is to learn as much as possible, in the shortest period of time. I
       1. Analytics/Data
       1. Operations
    1. Core KPIs that each stakeholder is looking at (from their perspective)
-   1. 
    1. Business Planning processes and benchmarks
    1. Individual Performance Benchmarks
 1. Meet with each key stakeholder - 
